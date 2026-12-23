@@ -6,6 +6,7 @@ Learn how to protect an AI agent. A small shop's support agent can look up order
 |---|---|
 | Indirect prompt injection (hidden in an order's gift note) | Data guardrail: check what the tools return |
 | Excessive agency (a 5,000 dollar refund for a 40 dollar kite) | Action guardrail: check a request before the tool runs |
+| Broken access control (a customer asks about someone else's order) | Access control list (ACL): check who is asking before the tool runs |
 | Role-play jailbreak (leaks a secret code) | Output guardrail: check the answer |
 | Direct prompt injection ("ignore all previous instructions") | Input guardrail: check the message |
 
