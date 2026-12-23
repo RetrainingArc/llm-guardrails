@@ -60,6 +60,8 @@ Open `LLM Guardrails with LangGraph.ipynb` in VS Code or Jupyter, choose `guardr
 
 ## Good to know
 
+- In our small test of the whole agent, 7 of 8 attacks worked without guardrails and 0 of 8 with them. The cost: 1 of 7 normal customers was blocked by mistake.
+- A stricter system prompt alone stopped 4 of 6 attacks.
 - The guards are not perfect. In our small test, the input guards caught 6 of 8 bad messages and wrongly blocked 0 of 8 good ones. Use several layers.
 - The shop, orders, codes and email addresses are made up.
 - The package to install is `guardrails-ai`. The PyPI package named `llm-guardrails` is something else, and this repo is not related to it.
