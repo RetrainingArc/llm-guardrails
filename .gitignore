@@ -1,0 +1,7 @@
+# our video production files
+script/
+
+guardrails-env/
+.env
+.ipynb_checkpoints/
+__pycache__/
